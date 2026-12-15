@@ -1,0 +1,20 @@
+# Sorties régénérées à chaque exécution
+sorties_kfp/
+mlruns/
+mlartifacts/
+__pycache__/
+.ipynb_checkpoints/
+resultat_pipeline.json
+etapes_2025
+run_arbre
+run_foret
+run_reprise
+run_script
+
+# Fichiers de configuration locaux
+.venv-wsl
+
+# Locaux ou secrets : jamais dans Git
+mlflow.db
+.env
+*.key
